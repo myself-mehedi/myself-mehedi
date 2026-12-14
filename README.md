@@ -71,7 +71,30 @@ I'm **Md Mehedi Hasan Sarker**, an **Electrical & Electronic Engineering (EEE)**
 
 ---
 
-### `03 // FEATURED PROJECTS`
+### `03 // FLAGSHIP PRODUCTION SYSTEMS`
+
+> Proprietary production platforms built end-to-end. Source code is kept private; live deployments and architectural highlights are shared below.
+
+<table>
+  <tr>
+    <td valign="top" width="100%">
+      <h3>
+        <a href="https://siliconstack.tech">SiliconStack</a>
+        &nbsp;
+        <img src="https://img.shields.io/badge/LIVE-SILICONSTACK.TECH-0D1526?style=flat-square&logo=vercel&logoColor=34D399" alt="Live at siliconstack.tech" align="absmiddle" />
+        <img src="https://img.shields.io/badge/SOURCE-PRIVATE_REPO-0D1526?style=flat-square&logo=github&logoColor=F59E0B" alt="Private Repository" align="absmiddle" />
+      </h3>
+      <p><b>Full-Stack Technical Publishing &amp; Custom CMS Platform</b> — Engineered from scratch to power <a href="https://siliconstack.tech">siliconstack.tech</a> with a hybrid Block + HTML editor, visual page builder, multi-format import/export pipeline, automated SEO/AEO/GEO suite, 7-role RBAC, signed direct cloud media uploads, and editorial revision tracking.</p>
+      <p>
+        <code>React 19</code> <code>TypeScript</code> <code>Express</code> <code>Vite</code> <code>Tailwind CSS</code> <code>Firebase &amp; Firestore</code> <code>Cloudinary</code> <code>Vercel</code>
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### `04 // RESEARCH & OPEN-SOURCE PROJECTS`
 
 <table>
   <tr>
@@ -110,7 +133,7 @@ I'm **Md Mehedi Hasan Sarker**, an **Electrical & Electronic Engineering (EEE)**
 
 ---
 
-### `04 // TECHNICAL TOOLKIT`
+### `05 // TECHNICAL TOOLKIT`
 
 <div align="center">
 
@@ -122,13 +145,16 @@ I'm **Md Mehedi Hasan Sarker**, an **Electrical & Electronic Engineering (EEE)**
 <img src="https://img.shields.io/badge/Semiconductor_Physics-0D1526?style=flat-square&logo=nvidia&logoColor=818CF8" alt="Semiconductor Physics" />
 <img src="https://img.shields.io/badge/Sensor_Systems-0D1526?style=flat-square&logo=raspberrypi&logoColor=F472B6" alt="Sensor Systems" />
 
-**Software, Web & AI Automation**
+**Full-Stack, Cloud & AI Automation**
 
 <img src="https://img.shields.io/badge/TypeScript-0D1526?style=flat-square&logo=typescript&logoColor=38BDF8" alt="TypeScript" />
 <img src="https://img.shields.io/badge/JavaScript-0D1526?style=flat-square&logo=javascript&logoColor=F59E0B" alt="JavaScript" />
 <img src="https://img.shields.io/badge/Python-0D1526?style=flat-square&logo=python&logoColor=34D399" alt="Python" />
 <img src="https://img.shields.io/badge/React-0D1526?style=flat-square&logo=react&logoColor=38BDF8" alt="React" />
-<img src="https://img.shields.io/badge/HTML5_%2F_CSS3-0D1526?style=flat-square&logo=html5&logoColor=F59E0B" alt="HTML5 CSS3" />
+<img src="https://img.shields.io/badge/Express-0D1526?style=flat-square&logo=express&logoColor=CBD5E1" alt="Express" />
+<img src="https://img.shields.io/badge/Vite-0D1526?style=flat-square&logo=vite&logoColor=818CF8" alt="Vite" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-0D1526?style=flat-square&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/Firebase-0D1526?style=flat-square&logo=firebase&logoColor=F59E0B" alt="Firebase" />
 <img src="https://img.shields.io/badge/AI_Automation-0D1526?style=flat-square&logo=openai&logoColor=34D399" alt="AI Automation" />
 <img src="https://img.shields.io/badge/Git_%26_GitHub-0D1526?style=flat-square&logo=git&logoColor=CBD5E1" alt="Git" />
 <img src="https://img.shields.io/badge/Vercel-0D1526?style=flat-square&logo=vercel&logoColor=FFFFFF" alt="Vercel" />
@@ -137,7 +163,7 @@ I'm **Md Mehedi Hasan Sarker**, an **Electrical & Electronic Engineering (EEE)**
 
 ---
 
-### `05 // GITHUB TELEMETRY`
+### `06 // GITHUB TELEMETRY`
 
 <div align="center">
   <img height="168" src="https://github-readme-stats.vercel.app/api?username=myself-mehedi&show_icons=true&hide_border=false&bg_color=0D1526&title_color=38BDF8&icon_color=F59E0B&text_color=CBD5E1&border_color=1E293B&border_radius=12" alt="Md Mehedi Hasan Sarker's GitHub Stats" />

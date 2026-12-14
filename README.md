@@ -5,23 +5,18 @@
 <br />
 
 <div align="center">
-  <a href="https://github.com/myself-mehedi?tab=repositories">
-    <img src="https://img.shields.io/badge/PROJECTS-EXPLORE_REPOS-0D1526?style=for-the-badge&logo=github&logoColor=38BDF8&labelColor=070B14" alt="Projects" />
-  </a>
-  <a href="https://github.com/myself-mehedi/Research">
-    <img src="https://img.shields.io/badge/RESEARCH-BSPDN_%2F_NANO--TSV-0D1526?style=for-the-badge&logo=academia&logoColor=F59E0B&labelColor=070B14" alt="Research" />
-  </a>
-  <a href="https://github.com/myself-mehedi/AI-Agency-Plan">
-    <img src="https://img.shields.io/badge/AI_AUTOMATION-SYSTEMS_%26_WORKFLOWS-0D1526?style=for-the-badge&logo=openai&logoColor=34D399&labelColor=070B14" alt="AI Automation" />
-  </a>
-  <!-- Uncomment and add your links anytime:
-  <a href="https://linkedin.com/in/YOUR-HANDLE">
+  <a href="https://www.linkedin.com/in/mdmehedihasansarker/">
     <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0D1526?style=for-the-badge&logo=linkedin&logoColor=38BDF8&labelColor=070B14" alt="LinkedIn" />
   </a>
-  <a href="mailto:YOUR-EMAIL">
+  <a href="mailto:mehedi.oarcreative@gmail.com">
     <img src="https://img.shields.io/badge/EMAIL-GET_IN_TOUCH-0D1526?style=for-the-badge&logo=gmail&logoColor=F59E0B&labelColor=070B14" alt="Email" />
   </a>
-  -->
+  <a href="https://github.com/myself-mehedi?tab=repositories">
+    <img src="https://img.shields.io/badge/PROJECTS-EXPLORE_REPOS-0D1526?style=for-the-badge&logo=github&logoColor=CBD5E1&labelColor=070B14" alt="Projects" />
+  </a>
+  <a href="https://github.com/myself-mehedi/Research">
+    <img src="https://img.shields.io/badge/RESEARCH-BSPDN_%2F_NANO--TSV-0D1526?style=for-the-badge&logo=academia&logoColor=34D399&labelColor=070B14" alt="Research" />
+  </a>
 </div>
 
 <br />

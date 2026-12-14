@@ -5,17 +5,17 @@
 <br />
 
 <div align="center">
+  <a href="https://nestbd.app">
+    <img src="https://img.shields.io/badge/FOUNDER-NESTBD.APP-0D1526?style=for-the-badge&logo=vercel&logoColor=34D399&labelColor=070B14" alt="Founder of NestBD" />
+  </a>
+  <a href="https://siliconstack.tech">
+    <img src="https://img.shields.io/badge/PLATFORM-SILICONSTACK.TECH-0D1526?style=for-the-badge&logo=rocket&logoColor=818CF8&labelColor=070B14" alt="SiliconStack" />
+  </a>
   <a href="https://www.linkedin.com/in/mdmehedihasansarker/">
     <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0D1526?style=for-the-badge&logo=linkedin&logoColor=38BDF8&labelColor=070B14" alt="LinkedIn" />
   </a>
   <a href="mailto:mehedi.oarcreative@gmail.com">
     <img src="https://img.shields.io/badge/EMAIL-GET_IN_TOUCH-0D1526?style=for-the-badge&logo=gmail&logoColor=F59E0B&labelColor=070B14" alt="Email" />
-  </a>
-  <a href="https://github.com/myself-mehedi?tab=repositories">
-    <img src="https://img.shields.io/badge/PROJECTS-EXPLORE_REPOS-0D1526?style=for-the-badge&logo=github&logoColor=CBD5E1&labelColor=070B14" alt="Projects" />
-  </a>
-  <a href="https://github.com/myself-mehedi/Research">
-    <img src="https://img.shields.io/badge/RESEARCH-BSPDN_%2F_NANO--TSV-0D1526?style=for-the-badge&logo=academia&logoColor=34D399&labelColor=070B14" alt="Research" />
   </a>
 </div>
 
@@ -23,12 +23,12 @@
 
 ### `01 // OVERVIEW`
 
-I'm **Md Mehedi Hasan Sarker**, an **Electrical & Electronic Engineering (EEE)** student at **American International University-Bangladesh (AIUB)**. My work sits at the intersection of **nanoscale semiconductor physics**, **VLSI & embedded hardware**, and **AI-driven automation**.
+I'm **Md Mehedi Hasan Sarker** — **Founder of [NestBD](https://nestbd.app)**, builder of **[SiliconStack](https://siliconstack.tech)**, and an **Electrical & Electronic Engineering (EEE)** student at **American International University-Bangladesh (AIUB)**. My work bridges **real-world product engineering**, **nanoscale semiconductor research**, and **AI-driven automation**.
 
+- **Founder & Builder:** Leading **[NestBD](https://nestbd.app)** (student housing, roommate matching & campus hub platform in Bangladesh) and engineering **[SiliconStack](https://siliconstack.tech)** (full-stack technical publishing & custom CMS platform).
 - **Current Research:** Thermal & IR-drop co-optimization of **Backside Power Delivery Networks (BSPDN)** with **Nano-TSVs** using COMSOL Multiphysics, plus passive smartphone sensor behavioral profiling.
 - **Hardware & Silicon Focus:** Microelectronics, FinFET-to-GAA device evolution, BEOL/FEOL interconnect modeling, VLSI, and embedded systems.
-- **Software & AI Automation:** Designing practical AI automation workflows, agentic systems, and interactive web tools for research and productivity.
-- **Open to:** Research collaborations in VLSI/semiconductors, hardware-software co-design, and AI automation projects.
+- **Open to:** Startup & product collaborations, VLSI/semiconductor research, hardware-software co-design, and AI automation projects.
 
 ---
 
@@ -77,16 +77,31 @@ I'm **Md Mehedi Hasan Sarker**, an **Electrical & Electronic Engineering (EEE)**
 
 <table>
   <tr>
-    <td valign="top" width="100%">
+    <td valign="top" width="50%">
+      <h3>
+        <a href="https://nestbd.app">NestBD</a>
+      </h3>
+      <p>
+        <img src="https://img.shields.io/badge/ROLE-FOUNDER-0D1526?style=flat-square&logo=sparkles&logoColor=34D399" alt="Founder" />
+        <img src="https://img.shields.io/badge/LIVE-NESTBD.APP-0D1526?style=flat-square&logo=vercel&logoColor=38BDF8" alt="Live at nestbd.app" />
+        <img src="https://img.shields.io/badge/SOURCE-PRIVATE-0D1526?style=flat-square&logo=github&logoColor=F59E0B" alt="Private Repository" />
+      </p>
+      <p><b>Student Housing Network &amp; Campus Hub Platform (Bangladesh)</b> — Founded and built <a href="https://nestbd.app">nestbd.app</a> to connect university students with verified zero-broker accommodation, compatible roommates, campus hub directories, and a student-to-student essentials marketplace.</p>
+      <p>
+        <code>Founder</code> <code>Full-Stack Platform</code> <code>Campus Hubs</code> <code>Zero-Broker Housing</code> <code>Production</code>
+      </p>
+    </td>
+    <td valign="top" width="50%">
       <h3>
         <a href="https://siliconstack.tech">SiliconStack</a>
-        &nbsp;
-        <img src="https://img.shields.io/badge/LIVE-SILICONSTACK.TECH-0D1526?style=flat-square&logo=vercel&logoColor=34D399" alt="Live at siliconstack.tech" align="absmiddle" />
-        <img src="https://img.shields.io/badge/SOURCE-PRIVATE_REPO-0D1526?style=flat-square&logo=github&logoColor=F59E0B" alt="Private Repository" align="absmiddle" />
       </h3>
-      <p><b>Full-Stack Technical Publishing &amp; Custom CMS Platform</b> — Engineered from scratch to power <a href="https://siliconstack.tech">siliconstack.tech</a> with a hybrid Block + HTML editor, visual page builder, multi-format import/export pipeline, automated SEO/AEO/GEO suite, 7-role RBAC, signed direct cloud media uploads, and editorial revision tracking.</p>
       <p>
-        <code>React 19</code> <code>TypeScript</code> <code>Express</code> <code>Vite</code> <code>Tailwind CSS</code> <code>Firebase &amp; Firestore</code> <code>Cloudinary</code> <code>Vercel</code>
+        <img src="https://img.shields.io/badge/LIVE-SILICONSTACK.TECH-0D1526?style=flat-square&logo=vercel&logoColor=34D399" alt="Live at siliconstack.tech" />
+        <img src="https://img.shields.io/badge/SOURCE-PRIVATE-0D1526?style=flat-square&logo=github&logoColor=F59E0B" alt="Private Repository" />
+      </p>
+      <p><b>Full-Stack Technical Publishing &amp; Custom CMS Platform</b> — Engineered from scratch to power <a href="https://siliconstack.tech">siliconstack.tech</a> with a hybrid Block + HTML editor, visual page builder, multi-format import/export pipeline, SEO/AEO/GEO suite, 7-role RBAC, signed cloud media uploads, and editorial revision tracking.</p>
+      <p>
+        <code>React 19</code> <code>TypeScript</code> <code>Express</code> <code>Vite</code> <code>Tailwind CSS</code> <code>Firebase</code> <code>Cloudinary</code> <code>Vercel</code>
       </p>
     </td>
   </tr>

@@ -124,32 +124,32 @@
     <!-- LEFT SIDE: Identity & Engineering Positioning -->
     <g transform="translate(76, 56)">
       <!-- Status Badge Pill -->
-      <rect x="0" y="0" width="338" height="28" rx="14" fill="#0F1D35" stroke="#1E3A5F" stroke-width="1"/>
+      <rect x="0" y="0" width="424" height="28" rx="14" fill="#0F1D35" stroke="#1E3A5F" stroke-width="1"/>
       <circle cx="18" cy="14" r="4" fill="#34D399">
         <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
       </circle>
-      <text x="32" y="18" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="0.9">EEE @ AIUB  ·  SILICON &amp; AI SYSTEMS</text>
+      <text x="32" y="18" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="0.9">FOUNDER @ NESTBD  ·  EEE @ AIUB  ·  DHAKA, BD</text>
 
       <!-- Main Name -->
       <text x="0" y="84" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.8">Md Mehedi Hasan Sarker</text>
 
       <!-- Role / Passion Tagline -->
-      <text x="0" y="122" fill="url(#accentCyan)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19.5" font-weight="600">VLSI &amp; Semiconductor Researcher  ·  Embedded Systems  ·  AI Automation</text>
+      <text x="0" y="122" fill="url(#accentCyan)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19.5" font-weight="600">Founder of NestBD  ·  VLSI &amp; Semiconductor Researcher  ·  AI Automation</text>
 
       <!-- Concise Engineering Mission -->
-      <text x="0" y="158" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5">Bridging nanoscale device physics, thermal/IR-drop co-optimization, and intelligent automation.</text>
+      <text x="0" y="158" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5">Building production platforms, nanoscale silicon research, and intelligent automation systems.</text>
 
       <!-- Bottom Spec Strip (Datasheet Style) -->
-      <line x1="0" y1="186" x2="660" y2="186" stroke="#1E293B" stroke-width="1"/>
+      <line x1="0" y1="186" x2="680" y2="186" stroke="#1E293B" stroke-width="1"/>
       <g transform="translate(0, 210)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
-        <text x="0" y="0" fill="#38BDF8" font-weight="600">RESEARCH</text>
-        <text x="74" y="0" fill="#CBD5E1">BSPDN · Nano-TSV · COMSOL</text>
+        <text x="0" y="0" fill="#34D399" font-weight="600">VENTURES</text>
+        <text x="74" y="0" fill="#CBD5E1">NestBD · SiliconStack</text>
 
-        <text x="292" y="0" fill="#F59E0B" font-weight="600">HARDWARE</text>
-        <text x="366" y="0" fill="#CBD5E1">VLSI · Microelectronics</text>
+        <text x="256" y="0" fill="#38BDF8" font-weight="600">RESEARCH</text>
+        <text x="330" y="0" fill="#CBD5E1">BSPDN · Nano-TSV · COMSOL</text>
 
-        <text x="546" y="0" fill="#34D399" font-weight="600">BUILD</text>
-        <text x="594" y="0" fill="#CBD5E1">AI Workflows</text>
+        <text x="538" y="0" fill="#F59E0B" font-weight="600">CORE</text>
+        <text x="580" y="0" fill="#CBD5E1">VLSI · AI Auto</text>
       </g>
     </g>
   </g>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 72" width="1200" height="72" role="img" aria-label="From Nanoscale Silicon Physics to Intelligent AI Automation">
+  <defs>
+    <linearGradient id="fbg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="50%" stop-color="#0D1526"/>
+      <stop offset="100%" stop-color="#070B14"/>
+    </linearGradient>
+    <linearGradient id="fline" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D1526"/>
+      <stop offset="25%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="75%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#0D1526"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="70" rx="12" fill="url(#fbg)" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="24" y="1" width="1152" height="2" fill="url(#fline)" opacity="0.85"/>
+
+  <!-- Left & Right Circuit Nodes -->
+  <g stroke="#1E3A5F" stroke-width="1.2" fill="none">
+    <path d="M 36 36 H 170 L 182 26 H 210"/>
+    <circle cx="210" cy="26" r="3" fill="#38BDF8" stroke="none"/>
+    <path d="M 1164 36 H 1030 L 1018 46 H 990"/>
+    <circle cx="990" cy="46" r="3" fill="#F59E0B" stroke="none"/>
+  </g>
+
+  <text x="600" y="41" text-anchor="middle" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="1.2">
+    FROM NANOSCALE SILICON PHYSICS TO INTELLIGENT AI AUTOMATION
+  </text>
+</svg>
